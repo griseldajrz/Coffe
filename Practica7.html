@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Coffee Hero</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800;900&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="logo">
+      <span>LOGO</span>
+    </div>
+
+    <nav class="menu">
+      <a class="active" href="#">Home</a>
+      <a href="#">Menu</a>
+      <a href="#">Deals</a>
+      <a href="#">Favourite</a>
+    </nav>
+
+    <div class="actions">
+      <button class="icon-btn" aria-label="Carrito">🛒</button>
+    </div>
+  </header>
+
+  <main class="hero">
+    <div class="rings" aria-hidden="true"></div>
+
+    <section class="hero-left">
+      <h1 class="kicker">
+        IT’ A BREAK<br>
+        WITH <span class="bold">COFFEE</span>
+      </h1>
+
+      <ul class="coffee-list" aria-label="repetición decorativa de la palabra COFFEE">
+        <li>COFFEE</li><li>COFFEE</li><li>COFFEE</li><li>COFFEE</li><li>COFFEE</li>
+      </ul>
+    </section>
+
+    <section class="hero-right">
+      <div class="mega">
+        <span>COFFEE</span>
+        <span>COFFEE</span>
+        <span>COFFEE</span>
+      </div>
+
+      <figure class="product">
+        <img class="drink" src="imagen/image0.png" alt="Bebida de café con crema" />
+
+      </figure>
+
+    </section>
+
+    <div class="dots" aria-label="indicadores">
+      <span class="dot active"></span><span class="dot"></span><span class="dot"></span>
+    </div>
+  </main>
+  <section class="product-section">
+    <nav class="product-nav">
+      <a class="active" href="#">COFFEE</a>
+      <a href="#">ICE TEA</a>
+      <a href="#">BEVERAGE</a>
+      <a href="#">JUICES</a>
+    </nav>
+
+    <div class="product-container">
+      <div class="left">
+        <div class="circle">
+          <div class="variant white">
+            <img src="imagen/image1.png" alt="White coffee">
+            <span>White</span>
+          </div>
+          <div class="variant milk">
+            <img src="imagen/image1.png" alt="Milk coffee">
+            <span>Milk</span>
+          </div>
+          <div class="variant dark">
+            <img src="imagen/image1.png" alt="Dark coffee">
+            <span>Dark</span>
+          </div>
+        </div>
+
+        <div class="main-cup">
+          <img src="imagen/image1.png" alt="Miltons Choco Coffee" />
+        </div>
+      </div>
+
+      <div class="right">
+        <h2>MILTON’S CHOCO COFFEE</h2>
+        <div class="stars">★★★★★</div>
+        <div class="price">$1.2</div>
+        <p>
+          Chocolate coffee, also known as a mocha, is a delightful drink that combines the rich flavors
+          of chocolate with the invigorating taste of coffee. This classic combination can be enjoyed hot or cold,
+          and is customizable to your preference.
+        </p>
+
+        <div class="controls">
+          <button>-</button>
+          <span>1</span>
+          <button>+</button>
+          <button class="add">ADD TO CART</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="process-section">
+    <div class="process-head">
+      <div>
+        <h3>The Best Taste<br>From The Process</h3>
+      </div>
+      <p>
+        Coffee goes from cherry on a tree to cup in three steps: pick &amp; process the fruit,
+        roast the beans for flavor, and brew the grounds for that perfect cup.
+      </p>
+    </div>
+
+    <div class="process-grid">
+      <article class="process-card dark">
+        <div class="icon">
+          <svg viewBox="0 0 64 64" width="60" height="60" aria-hidden="true">
+            <!-- Icono de tostado - llama y granos de café -->
+            <path d="M32 44 C28 48, 36 54, 32 58 C28 54, 36 48, 32 44" fill="#d79e62" stroke="#d79e62" stroke-width="2"/>
+            <ellipse cx="25" cy="38" rx="4" ry="2" fill="#3b2a21"/>
+            <ellipse cx="39" cy="38" rx="4" ry="2" fill="#3b2a21"/>
+            <ellipse cx="32" cy="34" rx="4" ry="2" fill="#3b2a21"/>
+          </svg>
+        </div>
+        <h4>Hand Roasted</h4>
+      </article>
+
+      <article class="process-card tan">
+        <div class="icon">
+          <svg viewBox="0 0 64 64" width="60" height="60" aria-hidden="true">
+            <!-- Icono de comercio directo - bolsa y flechas -->
+            <path d="M22 26 L42 26 L42 40 L22 40 Z" fill="none" stroke="#3b2a21" stroke-width="3"/>
+            <path d="M26 22 L26 26 M38 22 L38 26" stroke="#3b2a21" stroke-width="3"/>
+            <path d="M28 32 L36 32 M32 28 L32 36" stroke="#3b2a21" stroke-width="3"/>
+            <path d="M18 32 L22 32 M42 32 L46 32" stroke="#3b2a21" stroke-width="3"/>
+            <path d="M18 32 L20 30 M18 32 L20 34" stroke="#3b2a21" stroke-width="3"/>
+            <path d="M46 32 L44 30 M46 32 L44 34" stroke="#3b2a21" stroke-width="3"/>
+          </svg>
+        </div>
+        <h4>Direct Trade</h4>
+      </article>
+
+      <article class="process-card dark">
+        <div class="icon">
+          <svg viewBox="0 0 64 64" width="60" height="60" aria-hidden="true">
+            <!-- Icono de sabor orgánico - hoja -->
+            <path d="M32 20 C24 28, 32 44, 24 52 C32 44, 40 28, 32 20" fill="#d79e62"/>
+            <path d="M32 20 C40 28, 32 44, 40 52 C32 44, 24 28, 32 20" fill="#d79e62"/>
+            <path d="M32 20 L32 40" stroke="#3b2a21" stroke-width="2"/>
+          </svg>
+        </div>
+        <h4>Organic Taste</h4>
+      </article>
+    </div>
+  </section>
+
+<section class="flavour-section">
+  <h2>OUR POPULAR FLAVOUR</h2>
+
+  <div class="flavour-grid">
+    <article class="flavour-card featured">
+      <div class="label">Chocolate</div>
+      <div class="img-box">
+        <img src="imagen/image1.png" alt="Miltons Chocolate Coffee">
+      </div>
+      <div class="info">
+        <p>Hand Roasted Hot Chocolate With Milk</p>
+        <div class="meta">
+        <div class="price">$1.2</div>
+        <button class="add-btn">ADD TO CART</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="flavour-card">
+      <div class="label">Chocolate</div>
+      <div class="img-box">
+        <img src="imagen/image1.png" alt="Miltons Chocolate Coffee">
+      </div>
+      <div class="info">
+        <p>Hand Roasted Hot Chocolate With Milk</p>
+        <div class="meta">
+        <div class="price">$1.2</div>
+        <button class="add-btn outline">ADD TO CART</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="flavour-card">
+      <div class="label">Chocolate</div>
+      <div class="img-box">
+        <img src="imagen/image1.png" alt="Miltons Chocolate Coffee">
+      </div>
+      <div class="info">
+        <p>Hand Roasted Hot Chocolate With Milk</p>
+        <div class="meta">
+        <div class="price">$1.2</div>
+        <button class="add-btn outline">ADD TO CART</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="flavour-card">
+      <div class="label">Chocolate</div>
+      <div class="img-box">
+        <img src="imagen/image1.png" alt="Miltons Chocolate Coffee">
+      </div>
+      <div class="info">
+        <p>Hand Roasted Hot Chocolate With Milk</p>
+        <div class="meta">
+        <div class="price">$1.2</div>
+        <button class="add-btn outline">ADD TO CART</button>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <div class="dots">
+    <span class="dot active"></span>
+    <span class="dot"></span>
+  </div>
+</section>
+<section class="cta-section">
+  <div class="cta-wrap">
+    <div class="cta-left">
+      <h3>Get New Updates And Discount<br>Offers.</h3>
+      <p>
+        Score deals and stay ahead! Get notified of new arrivals, discounts,
+        and offers by signing up for updates.
+      </p>
+
+      <form class="cta-form" onsubmit="return false">
+        <input type="email" placeholder="Your Email..." required>
+        <button type="submit">SUBSCRIBE</button>
+      </form>
+    </div>
+
+    <div class="cta-right">
+      <img class="bag" src="imagen/image2.png" alt="Coffee Bag">
+
+    </div>
+  </div>
+</section>
+<footer class="site-footer">
+  <div class="footer-top">
+    <div class="brand">
+      <h4>MILTON’S</h4>
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer consequat libero
+        non libero dignissim, sed euismod lectus convallis. Sed consectetur nulla nec
+        tortor convallis, nec ultricies purus malesuada.
+      </p>
+    </div>
+
+    <nav class="col">
+      <h5>Page</h5>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Menu</a></li>
+        <li><a href="#">Deals</a></li>
+        <li><a href="#">Favourite</a></li>
+      </ul>
+    </nav>
+
+    <nav class="col">
+      <h5>Links</h5>
+      <ul>
+        <li><a href="#">Facebook</a></li>
+        <li><a href="#">Instagram</a></li>
+        <li><a href="#">Pinterest</a></li>
+        <li><a href="#">LinkedIn</a></li>
+      </ul>
+    </nav>
+
+    <div class="col">
+      <h5>Contacts</h5>
+      <ul class="contacts">
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V21a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-10.5Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          House No 123, Street, City
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 16.5v2a2.5 2.5 0 0 1-2.7 2.5A18 18 0 0 1 3 6.7 2.5 2.5 0 0 1 5.5 4h2l1.5 4-2 1.5a13 13 0 0 0 6.5 6.5L15 14l4 1.5Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          +123 4567 8910
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m3 6 9 7 9-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+          yourcompanyemail.com
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21a9 9 0 1 1 0-18 9 9 0 0 1 0 18Z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3.5 12h17M12 3.5c-2.5 2.2-3.5 5.2-3.5 8.5S9.5 18.3 12 20.5M12 3.5c2.5 2.2 3.5 5.2 3.5 8.5S14.5 18.3 12 20.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+          www.yourwebsitename.com
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-divider"></div>
+
+  <div class="footer-bottom">
+    All copyrights are reserved by YourCompanyName
+  </div>
+</footer>
+
+</body>
+</html>
